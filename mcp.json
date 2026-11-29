@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "gift-catalog": {
+      "type": "streamable-http",
+      "url": "https://personalized-gifts-guide.vercel.app/api/mcp/"
+    }
+  }
+}
