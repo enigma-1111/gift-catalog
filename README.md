@@ -71,6 +71,8 @@ A client can call `list_bots` with no arguments, or `search_gifts` with a query 
 ## Glama
 
 [![Fine Goods Gift Catalog MCP server](https://glama.ai/mcp/servers/enigma-1111/gift-catalog/badges/score.svg)](https://glama.ai/mcp/servers/enigma-1111/gift-catalog)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-enigma-1111-gift-catalog-4aadab89/badge.svg)](https://www.tensorblock.co/mcp/servers/github-enigma-1111-gift-catalog-4aadab89)
+
 
 The [Glama listing](https://glama.ai/mcp/servers/enigma-1111/gift-catalog) lets you browse this server's tools, check its quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
 
