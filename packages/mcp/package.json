@@ -5,7 +5,7 @@
   "description": "Zero-config stdio bridge to the free, read-only Fine Goods Gift Catalog MCP.",
   "type": "module",
   "bin": {
-    "finegoods-mcp": "./bin/finegoods-mcp.js"
+    "finegoods-mcp": "bin/finegoods-mcp.js"
   },
   "main": "./bin/finegoods-mcp.js",
   "files": [
