@@ -1,28 +1,52 @@
-# Gift Catalog
+# Fine Goods Gift Catalog
 
-Free, read-only gift catalog for bots: search personalized picks, open gift guides, list helper bots, and check holiday order-by dates. No API key.
+Free, read-only gift catalog for bots and agents: search personalized picks, match a gift brief, open gift guides and ideas, browse brands, gift sets, and the 3D town, list helper bots, and check holiday order-by and shipping deadlines. No API key.
 
 Publisher: Enigma  
-Homepage: https://personalized-gifts-guide.vercel.app  
+Homepage: https://finegoods.io/ai/  
 Contact: 1111enigma@proton.me  
-Version: 1.1.0 (matches the live server)
+Version: 1.4.0 (matches the live server)
 
 ## Endpoint
 
-`https://personalized-gifts-guide.vercel.app/api/mcp/`
+`https://finegoods.io/api/mcp/`
 
 This is a remote [Model Context Protocol](https://modelcontextprotocol.io/) server. Transport is Streamable HTTP. The trailing slash is required. No API key and no sign-in.
 
-It is listed on the Official MCP Registry as [`app.vercel.personalized-gifts-guide/gift-catalog`](https://registry.modelcontextprotocol.io/v0.1/servers/app.vercel.personalized-gifts-guide%2Fgift-catalog/versions/latest), version 1.1.0.
+It is listed on the Official MCP Registry as [`app.vercel.personalized-gifts-guide/gift-catalog`](https://registry.modelcontextprotocol.io/v0.1/servers/app.vercel.personalized-gifts-guide%2Fgift-catalog/versions/latest), version 1.4.0.
+
+## Install
+
+**Cursor plugin.** This repository is a single plugin. `.cursor-plugin/plugin.json` points at `mcp.json`, which connects to the remote server above. The root `plugin.json` is the matching Agent Plugins manifest.
+
+**Cursor MCP config.** Add this to `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "finegoods": {
+      "url": "https://finegoods.io/api/mcp/"
+    }
+  }
+}
+```
+
+**stdio clients.** `npx -y @finegoods/mcp` runs the zero-config bridge in [`packages/mcp`](packages/mcp/). No account, API key, or environment variables are required.
 
 ## Tools
 
-The server exposes four read-only tools:
+The server exposes ten read-only tools:
 
-- **Search gifts** (`search_gifts`) — Search published gift picks by who they're for, the occasion, the product type, or the store (Zazzle or Amazon). Returns titles, site pages, images where the catalog has them, and the already-correct product links. Prices are not in the catalog; the product page shows the current price.
+- **Search gifts** (`search_gifts`) — Search published gift picks by free text and optional recipient, occasion, product type, or store (Zazzle or Amazon). Returns titles, site pages, images where the catalog has them, and the already-correct product links.
+- **Find gift picks** (`find_gift_picks`) — Return a short list of picks that match a brief: occasion, budget, delivery date, and taste.
 - **Open a gift guide** (`get_guide`) — Fetch a published guide or bundle page, with a short summary and already-published product links.
+- **Search ideas** (`search_ideas`) — Search published Fine Goods ideas and how-to articles on choosing and personalizing gifts.
+- **Search brands** (`search_brands`) — Search approved Fine Goods brand partners and officially licensed brand pages.
+- **List gift sets** (`list_gift_sets`) — List published Enigma Collection matching gift sets.
+- **Browse Fine Goods Town** (`browse_town`) — Look up Fine Goods Town and its shops by shop slug or topic.
 - **List helper bots** (`list_bots`) — List the site's live public helper bots, with each one's short help text and share link.
 - **Order-by dates** (`order_by_dates`) — Holiday and occasion order-by dates, so a gift can be ordered in time to arrive.
+- **Check shipping deadline** (`check_shipping_deadline`) — Check a target delivery date against the published send-by calendar and merchant shipping rules.
 
 ## Limits
 
