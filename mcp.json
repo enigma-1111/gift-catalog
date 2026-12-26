@@ -3,7 +3,7 @@
   "mcpServers": {
     "gift-catalog": {
       "type": "streamable-http",
-      "url": "https://personalized-gifts-guide.vercel.app/api/mcp/"
+      "url": "https://finegoods.io/api/mcp/"
     }
   }
 }
