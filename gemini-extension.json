@@ -1,0 +1,10 @@
+{
+  "name": "gift-catalog",
+  "version": "1.4.0",
+  "description": "Free, read-only Fine Goods gift catalog: 10 tools for gift search, curated picks, guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping deadlines. No API key.",
+  "mcpServers": {
+    "gift-catalog": {
+      "httpUrl": "https://finegoods.io/api/mcp/"
+    }
+  }
+}

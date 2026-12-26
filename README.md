@@ -58,6 +58,12 @@ The server exposes ten read-only tools:
 
 A client can call `list_bots` with no arguments, or `search_gifts` with a query such as "gift for grandma" and an optional recipient or occasion filter.
 
+## Glama
+
+[![Fine Goods Gift Catalog MCP server](https://glama.ai/mcp/servers/enigma-1111/gift-catalog/badges/score.svg)](https://glama.ai/mcp/servers/enigma-1111/gift-catalog)
+
+The [Glama listing](https://glama.ai/mcp/servers/enigma-1111/gift-catalog) lets you browse this server's tools, check its quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## License
 
 MIT
