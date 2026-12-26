@@ -1,0 +1,47 @@
+{
+  "name": "@finegoods/mcp",
+  "version": "1.0.0",
+  "mcpName": "app.vercel.personalized-gifts-guide/gift-catalog",
+  "description": "Zero-config stdio bridge to the free, read-only Fine Goods Gift Catalog MCP.",
+  "type": "module",
+  "bin": {
+    "finegoods-mcp": "./bin/finegoods-mcp.js"
+  },
+  "main": "./bin/finegoods-mcp.js",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "license": "MIT",
+  "author": "Enigma",
+  "homepage": "https://finegoods.io/ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enigma-1111/gift-catalog.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/enigma-1111/gift-catalog/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fine-goods",
+    "gifts",
+    "gift-finder",
+    "shopping"
+  ]
+}
