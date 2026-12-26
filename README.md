@@ -48,6 +48,16 @@ The server exposes ten read-only tools:
 - **Order-by dates** (`order_by_dates`) — Holiday and occasion order-by dates, so a gift can be ordered in time to arrive.
 - **Check shipping deadline** (`check_shipping_deadline`) — Check a target delivery date against the published send-by calendar and merchant shipping rules.
 
+## Data Sources & Attribution
+
+Fine Goods Gift Catalog serves curated gift metadata from the following sources:
+
+- **Enigma Collection:** Products from Enigma's own Zazzle store, obtained through Zazzle's official public store RSS feed.
+- **Other Zazzle products:** Selected products from other Zazzle creators and licensed brand stores, obtained through Zazzle's public RSS feeds (`https://feed.zazzle.com/rss?` and store-specific feeds).
+- **Amazon and brand partners:** Manually curated affiliate links from the official Amazon Associates program and Refersion brand-partner programs.
+
+The catalog uses these feeds and curated links without unauthorized scraping. The MCP server returns already-published Fine Goods catalog data. Third-party product names, images, and designs remain the property of their respective owners. Fine Goods may earn a commission from affiliate links; as an Amazon Associate, Fine Goods earns from qualifying purchases.
+
 ## Limits
 
 - Read-only. It does not place orders or check out.
