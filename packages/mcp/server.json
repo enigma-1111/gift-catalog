@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.vercel.personalized-gifts-guide/gift-catalog",
   "title": "Fine Goods Gift Catalog",
-  "description": "Free, read-only, no API key: gift-brief matching, gift search, guides, 3D town, ideas & dates.",
-  "version": "1.4.0",
+  "description": "Free, read-only, no API key: gift-brief matching, gift and site search, guides, town, ideas & dates.",
+  "version": "1.5.0",
   "websiteUrl": "https://finegoods.io/ai/?utm_source=mcp-registry&utm_medium=referral&utm_campaign=mcp-launch-2026&utm_content=listing-finegoods-mcp",
   "icons": [
     { "src": "https://finegoods.io/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },

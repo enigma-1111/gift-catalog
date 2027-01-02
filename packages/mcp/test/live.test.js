@@ -17,6 +17,7 @@ const EXPECTED_TOOLS = [
   "search_brands",
   "list_gift_sets",
   "check_shipping_deadline",
+  "search_site",
 ];
 
 const bin = join(dirname(fileURLToPath(import.meta.url)), "..", "bin", "finegoods-mcp.js");
@@ -80,6 +81,7 @@ test("live smoke: initialize, tools/list, and list_bots match the remote server"
     }, 15000);
     assert.equal(initialized.result.protocolVersion, "2025-03-26");
     assert.equal(initialized.result.serverInfo.name, "fine-goods-catalog");
+    assert.equal(initialized.result.serverInfo.version, "1.5.0");
 
     child.stdin.write(`${JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" })}\n`);
     child.stdin.write(
@@ -114,7 +116,7 @@ test("live smoke: initialize, tools/list, and list_bots match the remote server"
     );
     const directNames = directList.json.result.tools.map((tool) => tool.name).sort();
     assert.deepEqual(bridgedNames, directNames);
-    assert.equal(directNames.length, 10);
+    assert.equal(directNames.length, 11);
 
     child.stdin.write(
       `${JSON.stringify({
