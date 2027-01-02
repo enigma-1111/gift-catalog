@@ -1,11 +1,11 @@
 # Fine Goods Gift Catalog
 
-Free, read-only gift catalog for bots and agents: search personalized picks, match a gift brief, open gift guides and ideas, browse brands, gift sets, and the 3D town, list helper bots, and check holiday order-by and shipping deadlines. No API key.
+Free, read-only gift catalog for bots and agents: search personalized picks, match a gift brief, open gift guides and ideas, browse brands, gift sets, and the 3D town, search the whole site, list helper bots, and check holiday order-by and shipping deadlines. No API key.
 
 Publisher: Enigma  
 Homepage: https://finegoods.io/ai/  
 Contact: 1111enigma@proton.me  
-Version: 1.4.0 (matches the live server)
+Version: 1.5.0 (matches the live server)
 
 ## Endpoint
 
@@ -35,7 +35,7 @@ It is listed on the Official MCP Registry as [`app.vercel.personalized-gifts-gui
 
 ## Tools
 
-The server exposes ten read-only tools:
+The server exposes eleven read-only tools:
 
 - **Search gifts** (`search_gifts`) — Search published gift picks by free text and optional recipient, occasion, product type, or store (Zazzle or Amazon). Returns titles, site pages, images where the catalog has them, and the already-correct product links.
 - **Find gift picks** (`find_gift_picks`) — Return a short list of picks that match a brief: occasion, budget, delivery date, and taste.
@@ -47,6 +47,7 @@ The server exposes ten read-only tools:
 - **List helper bots** (`list_bots`) — List the site's live public helper bots, with each one's short help text and share link.
 - **Order-by dates** (`order_by_dates`) — Holiday and occasion order-by dates, so a gift can be ordered in time to arrive.
 - **Check shipping deadline** (`check_shipping_deadline`) — Check a target delivery date against the published send-by calendar and merchant shipping rules.
+- **Search the site** (`search_site`) — Site-wide search across Fine Goods pages, gift guides, blog posts, ideas, 3D Town shops, public helper bots, Zazzle and Amazon products, and approved partner stores. Also returns live Zazzle search results and a tagged Amazon search link.
 
 ## Data Sources & Attribution
 
@@ -66,7 +67,7 @@ The catalog uses these feeds and curated links without unauthorized scraping. Th
 
 ## Try it
 
-A client can call `list_bots` with no arguments, or `search_gifts` with a query such as "gift for grandma" and an optional recipient or occasion filter.
+A client can call `list_bots` with no arguments, `search_gifts` with a query such as "gift for grandma" and an optional recipient or occasion filter, or `search_site` with a query such as "woombie".
 
 ## Glama
 

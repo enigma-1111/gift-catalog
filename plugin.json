@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gift-catalog",
-  "version": "1.4.0",
-  "description": "Free, read-only Fine Goods gift catalog: 10 tools for gift search, curated picks, guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping deadlines. No API key.",
+  "version": "1.5.0",
+  "description": "Free, read-only Fine Goods gift catalog: 11 tools for gift search, curated picks, guides, ideas, brands, gift sets, the 3D town, helper bots, shipping deadlines, and site-wide search. No API key.",
   "author": {
     "name": "Enigma",
     "email": "1111enigma@proton.me",
