@@ -13,7 +13,7 @@ Version: 1.5.0 (matches the live server)
 
 This is a remote [Model Context Protocol](https://modelcontextprotocol.io/) server. Transport is Streamable HTTP. The trailing slash is required. No API key and no sign-in.
 
-It is listed on the Official MCP Registry as [`app.vercel.personalized-gifts-guide/gift-catalog`](https://registry.modelcontextprotocol.io/v0.1/servers/app.vercel.personalized-gifts-guide%2Fgift-catalog/versions/latest), version 1.4.0.
+It is listed on the Official MCP Registry as [`app.vercel.personalized-gifts-guide/gift-catalog`](https://registry.modelcontextprotocol.io/v0.1/servers/app.vercel.personalized-gifts-guide%2Fgift-catalog/versions/latest), version 1.5.0.
 
 ## Install
 
